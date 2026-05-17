@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotels - HotelBooker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="images/logo3.png" alt="HotelBooker Logo" class="logo">
+      <div class="logo-text">
+        <h1><span class="hotel">Hotel</span><span class="booker">Booker</span></h1>
+        <p class="tagline">BOOK BETTER. STAY BETTER.</p>
+      </div>
+    </div>
+
+   
+   <nav>
+  <a href="#hero">Home</a>
+  <a href="#vision">Mission & Vision</a>
+  <a href="#developer">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#" class="login-btn">Login</a>
+</nav>
+  </header>
+
+  <section class="style-section">
+    <h2>Your style. These stays. A perfect match.</h2>
+    <p class="subtitle">Average prices based on current calendar month</p>
+
+    <div class="categories-tabs">
+      <button class="active" data-filter="luxury">Luxury Hotels</button>
+      <button data-filter="business">Business Hotels</button>
+      <button data-filter="family">Family Hotels</button>
+      <button data-filter="budget">Budget Hotels</button>
+      <button data-filter="beach">Beach Resorts</button>
+      
+    </div>
+
+    <div class="category-cards" id="hotel-grid">
+      <!-- Luxury Hotels -->
+      <div class="card luxury">
+        <img src="images/luxury1.webp" alt="Luxury Hotel">
+        <h3>Mandalay Bay Resort & Casino</h3>
+		 <p class="avg-price">$680 avg per night</p>
+        <ul class="features">
+          <li>Mandalay Bay Beach</li>
+          <li>Shark Reef Aquarium</li>
+          <li>Entertainment & Dining</li>
+        </ul>
+		<a href="rooms.html?hotel=mandalaybay" class="view-room-btn">View Rooms</a>
+
+      </div>
+      <div class="card luxury">
+        <img src="images/luxury2.jpg" alt="Luxury Hotel">
+        <h3>Trump International Hotel</h3>
+		 <p class="avg-price">$1040 avg per night</p>
+        <ul class="features">
+          <li>Spacious All‑Suite Rooms</li>
+          <li>Non‑Gaming, Non‑Smoking Atmosphere</li>
+          <li>Panoramic Views & Location</li>
+        </ul>
+		<a href="rooms.html?hotel=trumpinternationalhotel" class="view-room-btn">View Rooms</a>
+
+      </div>
+      <div class="card luxury">
+        <img src="images/luxury3.jpg" alt="Luxury Hotel">
+        <h3>Bellagio Hotel</h3>
+		 <p class="avg-price">$570 avg per night</p>
+        <ul class="features">
+          <li>Iconic Fountains of Bellagio</li>
+          <li>Luxury Design & Attractions</li>
+          <li>Dining & Entertainment</li>
+        </ul>
+		<a href="rooms.html?hotel=bellagio" class="view-room-btn">View Rooms</a>
+
+
+      </div>
+
+      <!-- Business Hotels -->
+      <div class="card business">
+        <img src="images/business1.jpg" alt="Business Hotel">
+        <h3>Sercotel Sorolla Palace</h3>
+		 <p class="avg-price">$680 avg per night</p>
+        <ul class="features">
+          <li>Central location</li>
+          <li>Meeting rooms</li>
+          <li>High-speed Wi-Fi</li>
+        </ul>
+        <a href="rooms.html?hotel=sercotel" class="view-room-btn">View Rooms</a>
+      </div>
+      <div class="card business">
+        <img src="images/business2.jfif" alt="Business Hotel">
+        <h3>Four Points Hotel</h3>
+		 <p class="avg-price">$500 avg per night</p>
+        <ul class="features">
+          <li>Workspace facilities</li>
+          <li>Complimentary coffee</li>
+          <li>Conference hall</li>
+        </ul>
+        <a href="rooms.html?hotel=fourpoints" class="view-room-btn">View Rooms</a>
+
+      </div>
+      <div class="card business">
+        <img src="images/business3.jpg" alt="Business Hotel">
+        <h3>Hotel Kohinoor Elite</h3>
+		 <p class="avg-price">$475 avg per night</p>
+        <ul class="features">
+          <li>Business lounge</li>
+          <li>Airport shuttle</li>
+          <li>24/7 support</li>
+        </ul>
+       <a href="rooms.html?hotel=kohinoorelite" class="view-room-btn">View Rooms</a>
+
+      </div>
+
+      <!-- Family Hotels -->
+      <div class="card family">
+        <img src="images/family1.jpg" alt="Family Hotel">
+        <h3>Dublin Skylon Hotel</h3>
+		 <p class="avg-price">$425 avg per night</p>
+        <ul class="features">
+          <li>Spacious family rooms</li>
+          <li>Kids play area</li>
+          <li>Breakfast included</li>
+        </ul>
+        <a href="rooms.html?hotel=dublinskylon" class="view-room-btn">View Rooms</a>
+      </div>
+      <div class="card family">
+        <img src="images/family2.jpeg" alt="Family Hotel">
+        <h3>Apex Hotel</h3>
+		 <p class="avg-price">$435 avg per night</p>
+        <ul class="features">
+          <li>Pet-friendly</li>
+          <li>Outdoor playground</li>
+          <li>Family dining</li>
+        </ul>
+        <a href="rooms.html?hotel=apexhotel" class="view-room-btn">View Rooms</a>
+      </div>
+      <div class="card family">
+        <img src="images/family3.avif" alt="Family Hotel">
+        <h3>The Aberdeen Altens Hotel </h3>
+		 <p class="avg-price">$440 avg per night</p>
+        <ul class="features">
+          <li>Childcare services</li>
+          <li>Swimming pool</li>
+          <li>Family packages</li>
+        </ul>
+        <a href="rooms.html?hotel=aberdeenaltens" class="view-room-btn">View Rooms</a>
+
+      </div>
+
+      <!-- Budget Hotels -->
+      <div class="card budget">
+        <img src="images/budget1.jpg" alt="Budget Hotel">
+        <h3>Sleep Inn Guarulhos Hotel</h3>
+		 <p class="avg-price">$90 avg per night</p>
+        <ul class="features">
+          <li>Affordable rooms</li>
+          <li>Free Wi-Fi</li>
+          <li>24/7 reception</li>
+        </ul>
+        <a href="rooms.html?hotel=sleepinn" class="view-room-btn">View Rooms</a>
+      </div>
+      <div class="card budget">
+        <img src="images/budget2.jpg" alt="Budget Hotel">
+        <h3>Mantra Melbourne Hotel</h3>
+		 <p class="avg-price">$115 avg per night</p>
+        <ul class="features">
+          <li>Central location</li>
+          <li>Basic amenities</li>
+          <li>Breakfast available</li>
+        </ul>
+        <a href="rooms.html?hotel=mantramelbourne" class="view-room-btn">View Rooms</a>
+      </div>
+      <div class="card budget">
+        <img src="images/budget3.jpg" alt="Budget Hotel">
+        <h3>Travelodge Glasgow Hotel</h3>
+		 <p class="avg-price">$105 avg per night</p>
+        <ul class="features">
+          <li>Low-cost rooms</li>
+          <li>Shared kitchen</li>
+          <li>Friendly staff</li>
+        </ul>
+        <a href="rooms.html?hotel=travelodgeglasgow" class="view-room-btn">View Rooms</a>
+       </div>
+
+      <!-- Beach Resorts -->
+      <div class="card beach">
+        <img src="images/resort1.webp" alt="Beach Resort">
+        <h3>Sun Beach Resort</h3>
+		 <p class="avg-price">$260 avg per night</p>
+        <ul class="features">
+          <li>Oceanfront villas</li>
+          <li>Private beach</li>
+          <li>Water sports</li>
+        </ul>
+        <a href="rooms.html?hotel=sunbeach" class="view-room-btn">View Rooms</a>
+
+      </div>
+      <div class="card beach">
+        <img src="images/resort2.jpg" alt="Beach Resort">
+        <h3>Surf & Sand Resort</h3>
+		 <p class="avg-price">$280 avg per night</p>
+        <ul class="features">
+          <li>Infinity pool</li>
+          <li>Beach bar</li>
+          <li>Sunset views</li>
+        </ul>
+        <a href="rooms.html?hotel=surfandsand" class="view-room-btn">View Room</a>
+
+      </div>
+       <div class="card beach">
+        <img src="images/resort3.jpg" alt="Beach Resort">
+        <h3>Costa Hollywood Beach Resort</h3>
+		 <p class="avg-price">$255 avg per night</p>
+        <ul class="features">
+          <li>Oceanfront villas</li>
+          <li>Private beach</li>
+          <li>Water sports</li>
+        </ul>
+        <a href="rooms.html?hotel=costahollywood" class="view-room-btn">View Rooms</a>
+      </div>
+	 <script>
+  const buttons = document.querySelectorAll('.categories-tabs button');
+  const cards = document.querySelectorAll('.card');
+
+  function filterHotels(category) {
+    cards.forEach(card => {
+     if (card.classList.contains(category)) {
+      card.style.display = 'block';
+   } else {
+      card.style.display = 'none';
+}
+
+    });
+    // Save the selected category in localStorage
+    localStorage.setItem('selectedCategory', category);
+  }
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      buttons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+
+      const selectedCategory = button.getAttribute('data-filter');
+      filterHotels(selectedCategory);
+    });
+  });
+
+  // On page load, check if a category was saved
+  window.addEventListener('DOMContentLoaded', () => {
+    const savedCategory = localStorage.getItem('selectedCategory') || 'luxury';
+    // Highlight the correct button
+    buttons.forEach(btn => {
+      btn.classList.remove('active');
+      if (btn.getAttribute('data-filter') === savedCategory) {
+        btn.classList.add('active');
+      }
+    });
+    filterHotels(savedCategory);
+  });
+</script>

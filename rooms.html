@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms - HotelBooker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="images/logo3.png" alt="HotelBooker Logo" class="logo">
+      <div class="logo-text">
+        <h1><span class="hotel">Hotel</span><span class="booker">Booker</span></h1>
+        <p class="tagline">BOOK BETTER. STAY BETTER.</p>
+      </div>
+    </div>
+
+   
+   <nav>
+  <a href="#hero">Home</a>
+  <a href="#vision">Mission & Vision</a>
+  <a href="#developer">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#" class="login-btn">Login</a>
+</nav>
+  </header>
+
+  <section class="style-section">
+    <!-- This heading will be replaced dynamically -->
+    <h2 id="hotel-name">Rooms</h2>
+    <p class="subtitle">Choose from our room options below</p>
+
+    <div class="category-cards" id="room-grid">
+      <!-- Mandalay Bay Resort & Casino Rooms -->
+      <div class="card mandalaybay">
+        <img src="images/l11.jpg" alt="Deluxe Room">
+        <h3>Room 1</h3>
+        <p class="price">$750/night</p>
+        <ul class="features">
+          <li>King-size bed</li>
+          <li>Elegant workspace</li>
+          <li>Artistic wall design</li>
+        </ul>
+       <a href="room-details.html?hotel=luxury1&room=1" class="view-room-btn">Room Details</a>
+      </div>
+      <div class="card mandalaybay">
+        <img src="images/l12.jpg" alt="Executive Suite">
+        <h3>Room 2</h3>
+        <p class="price">$700/night</p>
+        <ul class="features">
+          <li>King-size bed</li>
+          <li>Designer headboard</li>
+          <li>Seating area</li>
+        </ul>
+       <a href="room-details.html?hotel=luxury1&room=2" class="view-room-btn">Room Details</a>
+
+      </div>
+      <div class="card mandalaybay">
+        <img src="images/l13.jpg" alt="Presidential Suite">
+        <h3>Room 3</h3>
+        <p class="price">$600/night</p>
+        <ul class="features">
+          <li>King-size bed</li>
+          <li>Panoramic windows</li>
+          <li>Luxury bathroom</li>
+        </ul>
+        <a href="room-details.html?hotel=luxury1&room=3" class="view-room-btn">Room Details</a>
+      </div>
+
+      <!-- Trump International Hotel -->
+      <div class="card trumpinternationalhotel">
+        <img src="images/l21.jpg" alt="Luxury Suite">
+        <h3>Room 1</h3>
+        <p class="price">$970/night</p>
+        <ul class="features">
+          <li>King bed premium linens</li>
+          <li>Dark wood bedside tables</li>
+          <li>Elegant seating area chairs</li>
+        </ul>
+        <a href="room-details.html?hotel=luxury2&room=1" class="view-room-btn">Room Details</a>
+      </div>
+      <div class="card trumpinternationalhotel">
+        <img src="images/l22.jpg" alt="Executive Room">
+        <h3>Room 2</h3>
+        <p class="price">$1050/night</p>
+        <ul class="features">
+          <li>King bed leather headboard</li>
+          <li>Glass coffee table décor</li>
+          <li>Large panoramic window views</li>
+        </ul>
+        <a href="room-details.html?hotel=luxury2&room=2" class="view-room-btn">Room Details</a>
+      </div>
+      <div class="card trumpinternationalhotel">
+        <img src="images/l23.jpg" alt="Presidential Suite">
+        <h3>Room 3</h3>
+        <p class="price">$1100/night</p>
+        <ul class="features">
+          <li>Private spa</li>
+          <li>Sofa seating area comfort</li>
+          <li>Exclusive lounge</li>
+        </ul>
+        <a href="room-details.html?hotel=luxury2&room=3" class="view-room-btn">Room Details</a>
+      </div>
+      <!-- Bellagio Hotel Rooms -->
+<div class="card bellagio">
+  <img src="images/l31.jpg" alt="Deluxe Room">
+  <h3>Room 1</h3>
+  <p class="price">$650/night</p>
+  <ul class="features">
+    <li>King-size bed</li>
+    <li>Fountain view balcony</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=luxury3&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card bellagio">
+  <img src="images/l32.jpg" alt="Executive Suite">
+  <h3>Room 2</h3>
+  <p class="price">$520/night</p>
+  <ul class="features">
+    <li>Private pool</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=luxury3&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card bellagio">
+  <img src="images/l33.jpg" alt="Presidential Suite">
+  <h3>Room 3</h3>
+  <p class="price">$550/night</p>
+  <ul class="features">
+    <li>Private lounge</li>
+    <li>Butler service</li>
+    <li>Exclusive dining</li>
+  </ul>
+  <a href="room-details.html?hotel=luxury3&room=3" class="view-room-btn">Room Details</a>
+</div>
+
+<!-- Sercotel Sorolla Palace Rooms -->
+<div class="card sercotel">
+  <img src="images/b11.jpg" alt="Standard Room">
+  <h3>Room 1</h3>
+  <p class="price">$450/night</p>
+  <ul class="features">
+    <li>Comfortable bed</li>
+    <li>Work desk</li>
+    <li>Free Wi-Fi</li>
+  </ul>
+  <a href="room-details.html?hotel=business1&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card sercotel">
+  <img src="images/b12.jpg" alt="Executive Room">
+  <h3>Room 2</h3>
+  <p class="price">$500/night</p>
+  <ul class="features">
+    <li>Spacious suite</li>
+    <li>Business lounge access</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=business1&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card sercotel">
+  <img src="images/b13.jpg" alt="Presidential Suite">
+  <h3>Room 3</h3>
+  <p class="price">$550/night</p>
+  <ul class="features">
+    <li>Private living area</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=business1&room=3" class="view-room-btn">Room Details</a>
+</div>
+
+<!-- Four Points Hotel Rooms -->
+<div class="card fourpoints">
+  <img src="images/b21.jpg" alt="Standard Room">
+  <h3>Room 1</h3>
+  <p class="price">$420/night</p>
+  <ul class="features">
+    <li>Comfortable queen bed</li>
+    <li>Work desk</li>
+    <li>Free Wi-Fi</li>
+  </ul>
+  <a href="room-details.html?hotel=business1&room=3" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card fourpoints">
+  <img src="images/b22.jpg" alt="Executive Room">
+  <h3>Room 2</h3>
+  <p class="price">$480/night</p>
+  <ul class="features">
+    <li>Spacious suite</li>
+    <li>Business lounge access</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=business2&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card fourpoints">
+  <img src="images/b23.jpg" alt="Presidential Suite">
+  <h3>Room 3</h3>
+  <p class="price">$530/night</p>
+  <ul class="features">
+    <li>Private living area</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=business2&room=3" class="view-room-btn">Room Details</a>
+</div>
+
+<!-- Hotel Kohinoor Elite Rooms -->
+<div class="card kohinoorelite">
+  <img src="images/b31.jpg" alt="Standard Room">
+  <h3>Room 1</h3>
+  <p class="price">$400/night</p>
+  <ul class="features">
+    <li>Comfortable double bed</li>
+    <li>Work desk</li>
+    <li>Free Wi-Fi</li>
+  </ul>
+  <a href="room-details.html?hotel=business3&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card kohinoorelite">
+  <img src="images/b32.jpg" alt="Executive Room">
+  <h3>Room 2</h3>
+  <p class="price">$460/night</p>
+  <ul class="features">
+    <li>Spacious suite</li>
+    <li>Business lounge access</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=business3&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card kohinoorelite">
+  <img src="images/b33.jpg" alt="Presidential Suite">
+  <h3>Room 3</h3>
+  <p class="price">$520/night</p>
+  <ul class="features">
+    <li>Private living area</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+ <a href="room-details.html?hotel=business3&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Dublin Skylon Hotel Rooms -->
+<div class="card dublinskylon">
+  <img src="images/f11.jpg" alt="Family Room">
+  <h3>Room 1</h3>
+  <p class="price">$380/night</p>
+  <ul class="features">
+    <li>Spacious family suite</li>
+    <li>Kids play area</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+ <a href="room-details.html?hotel=family1&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card dublinskylon">
+  <img src="images/f12.jpg" alt="Executive Family Suite">
+  <h3>Room 2</h3>
+  <p class="price">$420/night</p>
+  <ul class="features">
+    <li>Two bedrooms</li>
+    <li>Living area</li>
+    <li>Family dining options</li>
+  </ul>
+  <a href="room-details.html?hotel=family1&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card dublinskylon">
+  <img src="images/f13.webp" alt="Premium Family Suite">
+  <h3>Room 3</h3>
+  <p class="price">$480/night</p>
+  <ul class="features">
+    <li>Private lounge</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=family1&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Apex Hotel Rooms -->
+<div class="card apexhotel">
+  <img src="images/f21.jpg" alt="Family Room">
+  <h3>Room 1</h3>
+  <p class="price">$350/night</p>
+  <ul class="features">
+    <li>Spacious family suite</li>
+    <li>Kids play area</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=family2&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card apexhotel">
+  <img src="images/f22.jpg" alt="Executive Family Suite">
+  <h3>Room 2</h3>
+  <p class="price">$460/night</p>
+  <ul class="features">
+    <li>Two bedrooms</li>
+    <li>Living area</li>
+    <li>Family dining options</li>
+  </ul>
+   <a href="room-details.html?hotel=family2&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card apexhotel">
+  <img src="images/f23.png" alt="Premium Family Suite">
+  <h3>Room 3</h3>
+  <p class="price">$500/night</p>
+  <ul class="features">
+    <li>Private lounge</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=family2&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- The Aberdeen Altens Hotel Rooms -->
+<div class="card aberdeenaltens">
+  <img src="images/f31.jpeg" alt="Family Room">
+  <h3>Room 1</h3>
+  <p class="price">$370/night</p>
+  <ul class="features">
+    <li>Spacious family suite</li>
+    <li>Kids play area</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=family3&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card aberdeenaltens">
+  <img src="images/f32.jpg" alt="Executive Family Suite">
+  <h3>Room 2</h3>
+  <p class="price">$440/night</p>
+  <ul class="features">
+    <li>Two bedrooms</li>
+    <li>Living area</li>
+    <li>Family dining options</li>
+  </ul>
+ <a href="room-details.html?hotel=family3&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card aberdeenaltens">
+  <img src="images/f33.webp" alt="Premium Family Suite">
+  <h3>Room 3</h3>
+  <p class="price">$520/night</p>
+  <ul class="features">
+    <li>Private lounge</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=family3&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Sleep Inn Guarulhos Hotel Rooms -->
+<div class="card sleepinn">
+  <img src="images/bd11.jfif" alt="Standard Room">
+  <h3>Room 1</h3>
+  <p class="price">$120/night</p>
+  <ul class="features">
+    <li>Comfortable double bed</li>
+    <li>Air conditioning</li>
+    <li>Free Wi-Fi</li>
+  </ul>
+  <a href="room-details.html?hotel=budget1&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card sleepinn">
+  <img src="images/bd12.jpg" alt="Business Room">
+  <h3>Room 2</h3>
+  <p class="price">$140/night</p>
+  <ul class="features">
+    <li>Work desk</li>
+    <li>Complimentary breakfast</li>
+    <li>City view</li>
+  </ul>
+  <a href="room-details.html?hotel=budget1&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card sleepinn">
+  <img src="images/bd13.jpg" alt="Executive Suite">
+  <h3>Room 3</h3>
+  <p class="price">$100/night</p>
+  <ul class="features">
+    <li>Separate living area</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=budget1&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Mantra Melbourne Hotel Rooms -->
+<div class="card mantramelbourne">
+  <img src="images/bd21.jpg" alt="Standard Room">
+  <h3>Room 1</h3>
+  <p class="price">$110/night</p>
+  <ul class="features">
+    <li>Comfortable queen bed</li>
+    <li>Air conditioning</li>
+    <li>Free Wi-Fi</li>
+  </ul>
+   <a href="room-details.html?hotel=budget2&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card mantramelbourne">
+  <img src="images/bd22.jpg" alt="Business Room">
+  <h3>Room 2</h3>
+  <p class="price">$130/night</p>
+  <ul class="features">
+    <li>Work desk</li>
+    <li>Complimentary breakfast</li>
+    <li>City view</li>
+  </ul>
+ <a href="room-details.html?hotel=budget2&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card mantramelbourne">
+  <img src="images/bd23.jpg" alt="Executive Suite">
+  <h3>Room 3</h3>
+  <p class="price">$115/night</p>
+  <ul class="features">
+    <li>Separate living area</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+  <a href="room-details.html?hotel=budget2&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Travelodge Glasgow Hotel Rooms -->
+<div class="card travelodgeglasgow">
+  <img src="images/bd31.jpg" alt="Standard Room">
+  <h3>Room 1</h3>
+  <p class="price">$105/night</p>
+  <ul class="features">
+    <li>Comfortable double bed</li>
+    <li>Air conditioning</li>
+    <li>Free Wi-Fi</li>
+  </ul>
+  <a href="room-details.html?hotel=budget3&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card travelodgeglasgow">
+  <img src="images/bd32.jpg" alt="Business Room">
+  <h3>Room 2</h3>
+  <p class="price">$125/night</p>
+  <ul class="features">
+    <li>Work desk</li>
+    <li>Complimentary breakfast</li>
+    <li>City view</li>
+  </ul>
+   <a href="room-details.html?hotel=budget3&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card travelodgeglasgow">
+  <img src="images/bd33.jpg" alt="Executive Suite">
+  <h3>Room 3</h3>
+  <p class="price">$95/night</p>
+  <ul class="features">
+    <li>Separate living area</li>
+    <li>Luxury bathroom</li>
+    <li>Concierge service</li>
+  </ul>
+   <a href="room-details.html?hotel=budget3&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Sun Beach Resort Rooms -->
+<div class="card sunbeach">
+  <img src="images/r11.jpg" alt="Ocean View Room">
+  <h3>Room 1</h3>
+  <p class="price">$200/night</p>
+  <ul class="features">
+    <li>King-size bed</li>
+    <li>Balcony with sea view</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+   <a href="room-details.html?hotel=beach1&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card sunbeach">
+  <img src="images/r12.jpg" alt="Beachfront Suite">
+  <h3>Room 2</h3>
+  <p class="price">$260/night</p>
+  <ul class="features">
+    <li>Direct beach access</li>
+    <li>Private lounge</li>
+    <li>Luxury bathroom</li>
+  </ul>
+ <a href="room-details.html?hotel=beach1&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card sunbeach">
+  <img src="images/r13.jpeg" alt="Presidential Villa">
+  <h3>Room 3</h3>
+  <p class="price">$320/night</p>
+  <ul class="features">
+    <li>Private pool</li>
+    <li>Butler service</li>
+    <li>Exclusive dining</li>
+  </ul>
+<a href="room-details.html?hotel=beach1&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Surf and Sand Resort Rooms -->
+<div class="card surfandsand">
+  <img src="images/r21.jpg" alt="Ocean View Room">
+  <h3>Ocean View Room</h3>
+  <p class="price">$180/night</p>
+  <ul class="features">
+    <li>King-size bed</li>
+    <li>Balcony with sea view</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=beach2&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card surfandsand">
+  <img src="images/r22.webp" alt="Beachfront Suite">
+  <h3>Beachfront Suite</h3>
+  <p class="price">$240/night</p>
+  <ul class="features">
+    <li>Direct beach access</li>
+    <li>Private lounge</li>
+    <li>Luxury bathroom</li>
+  </ul>
+  <a href="room-details.html?hotel=beach2&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card surfandsand">
+  <img src="images/r23.jpg" alt="Presidential Villa">
+  <h3>Presidential Villa</h3>
+  <p class="price">$420/night</p>
+  <ul class="features">
+    <li>Private pool</li>
+    <li>Butler service</li>
+    <li>Exclusive dining</li>
+  </ul>
+  <a href="room-details.html?hotel=beach2&room=3" class="view-room-btn">Room Details</a>
+</div>
+<!-- Costa Hollywood Beach Resort Rooms -->
+<div class="card costahollywood">
+  <img src="images/r31.jpg" alt="Ocean View Room">
+  <h3>Room 1</h3>
+  <p class="price">$170/night</p>
+  <ul class="features">
+    <li>King-size bed</li>
+    <li>Balcony with sea view</li>
+    <li>Complimentary breakfast</li>
+  </ul>
+  <a href="room-details.html?hotel=beach3&room=1" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card costahollywood">
+  <img src="images/r32.jpg" alt="Beachfront Suite">
+  <h3>Room 2</h3>
+  <p class="price">$250/night</p>
+  <ul class="features">
+    <li>Direct beach access</li>
+    <li>Private lounge</li>
+    <li>Luxury bathroom</li>
+  </ul>
+   <a href="room-details.html?hotel=beach3&room=2" class="view-room-btn">Room Details</a>
+</div>
+
+<div class="card costahollywood">
+  <img src="images/r33.jpeg" alt="Presidential Villa">
+  <h3>Room 3</h3>
+  <p class="price">$350/night</p>
+  <ul class="features">
+    <li>Private pool</li>
+    <li>Butler service</li>
+    <li>Exclusive dining</li>
+  </ul>
+   <a href="room-details.html?hotel=beach3&room=3" class="view-room-btn">Room Details</a>
+</div>
+
+    </div>
+  </section>
+
+  <script>
+    // Get hotel parameter from URL
+    const params = new URLSearchParams(window.location.search);
+    const hotel = params.get('hotel');
+
+    // Map hotel codes to names
+    const hotelNames = {
+      mandalaybay: "Mandalay Bay Resort & Casino",
+      trumpinternationalhotel: "Trump International Hotel",
+      bellagio: "Bellagio Hotel",
+      sercotel: "Sercotel Sorolla Palace",
+      fourpoints: "Four Points Hotel",
+      kohinoorelite: "Hotel Kohinoor Elite",
+      dublinskylon: "Dublin Skylon Hotel",
+      apexhotel: "Apex Hotel",
+      aberdeenaltens: "The Aberdeen Altens Hotel ",
+      sleepinn: "Sleep Inn Guarulhos Hotel",
+      mantramelbourne: "Mantra Melbourne Hotel",
+      travelodgeglasgow: "Travelodge Glasgow Hotel",
+      sunbeach: "Sun Beach Resort",
+      surfandsand: "Surf & Sand Resort",
+      costahollywood: "Costa Hollywood Beach Resort"
+    };
+
+    // Update heading
+    document.getElementById('hotel-name').textContent = hotelNames[hotel] || "Rooms";
+
+    // Initial state: show only selected hotel's rooms
+    window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.card').forEach(card => {
+        if (card.classList.contains(hotel)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+
